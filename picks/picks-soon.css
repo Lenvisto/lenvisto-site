@@ -203,3 +203,19 @@ p { margin: 0 0 .8rem; }
   background: var(--navy);
   border-bottom: 2px solid rgba(242,179,61,.45);
 }
+
+/* Imprint destination (easy to remove): post-gate link to LenvistoPicks.com */
+.p-visit { margin: 1rem 0 .9rem; }
+.p-visit__btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px; min-width: 44px;
+  padding: .8rem 1.35rem;
+  background: var(--gold); color: var(--navy);
+  font-weight: 900; font-size: 1.05rem; letter-spacing: .01em;
+  text-decoration: none; border-radius: 8px;
+  border: 2px solid #d99a1f;
+  box-shadow: 0 8px 20px rgba(0,0,0,.28);
+}
+.p-visit__btn:hover { background: var(--gold-2); }
+.p-visit__btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.p-hero--photo .p-visit { max-width: 40rem; }
