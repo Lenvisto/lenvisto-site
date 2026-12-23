@@ -396,3 +396,20 @@ a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-ra
   color: var(--muted);
   max-width: 46rem;
 }
+
+/* Draft Terms and Privacy pages */
+.draft-note {
+  display: inline-block;
+  margin: 0 0 1rem;
+  padding: .2rem .65rem;
+  font-size: .82rem;
+  font-weight: 700;
+  color: var(--navy);
+  background: #fdf0d3;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+}
+.legal-doc ul { margin: 0 0 1rem; padding-left: 1.2rem; }
+.legal-doc li { margin: 0 0 .45rem; }
+.legal-doc a { overflow-wrap: anywhere; }
+.site-footer a { text-underline-offset: .15em; }
